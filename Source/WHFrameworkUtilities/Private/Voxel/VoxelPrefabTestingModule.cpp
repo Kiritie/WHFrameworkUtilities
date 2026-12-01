@@ -155,8 +155,7 @@ void UVoxelPrefabTestingModule::OnRefresh(float InDeltaSeconds, bool bInEditor)
 	if (!Camera || !GetPlacementAgent(Controller)) return;
 	if (!Controller->GetPawn())
 	{
-		const FRotator Rotation(-45.f, 0.f, 0.f);
-		Camera->SetInitialView(Rotation, 0.f);
+		const FRotator Rotation = FRotator::ZeroRotator;
 		Camera->SetDesiredPivot(FVector(0., 0., 12. * Voxel->BlockSize()), Rotation);
 	}
 	bCameraInitialized = true;
