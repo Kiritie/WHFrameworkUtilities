@@ -340,7 +340,7 @@ void UWidgetVoxelPrefabTestingPanel::CapturePrefab(const FString& NewPackageName
 			Panel->CurrentPrefabAsset = Asset;
 		}
 		Asset->Modify();
-		Asset->PackedCells.Reset();
+		Asset->PackedCells.Bytes.Reset();
 		Asset->PackedPalette.Reset();
 		Asset->Data = MoveTemp(Data);
 		Asset->PostEditChange();
