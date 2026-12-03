@@ -13,7 +13,7 @@ class WHFRAMEWORKUTILITIES_API UTestingSettings : public UDeveloperSettings
 	GENERATED_BODY()
 
 public:
-	virtual FName GetCategoryName() const override { return TEXT("WHFramework"); }
+	virtual FName GetCategoryName() const override { return TEXT("Testing"); }
 
 	UPROPERTY(Config, EditAnywhere, Category = "Catalog")
 	TArray<TSoftObjectPtr<UTestingCatalogData>> Catalogs;
